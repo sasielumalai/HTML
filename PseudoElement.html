@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p::first-letter {
+            color: purple;
+        }
+
+        p::first-line {
+            background-color: greenyellow;
+        }
+
+        p::before {
+            content: "theni";
+        }
+
+        p::after {
+            content: "vasal";
+        }
+
+        div::selection {
+            background-color: black;
+            color: red;
+        }
+
+        ul>li::marker {
+            content: "emoji:";
+        }
+
+        /*input[type] {
+            width: 400px;
+        }*/
+        input[type="email"] {
+            width: 400px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <p> emojii </p>
+    <div><!--lorem40(default content)-->
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi, nemo nisi recusandae explicabo, odit ab facere
+        aspernatur sint est illum in tenetur odio officiis atque itaque corporis quidem doloremque ullam fuga? Libero,
+        nisi. Quis hic eveniet asperiores quos temporibus modi.
+    </div>
+    <ul>
+        <li>lilly</li>
+        <li>rose</li>
+        <li>jasmin</li>
+        <li>hibiscus</li>
+    </ul>
+
+    <form>
+        <label for="">Username</label>
+        <input><br><br>
+        <label for="">Email</label>
+        <input type="email"><br><br>
+        <label for="">Password</label>
+        <input type="password"><br><br>
+    </form>
+
+
+
+
+
+</body>
+
+</html>

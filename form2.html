@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form method="post" novalidate> <!-- give either method-(get-unsecure in url,post-secure without url) or action ,action- used to navigate next webpage. novalidate- remove all validation from webpage
+         -->
+        <label for="uname">Name:</label>
+        <input id="uname" type="text" name="uname" autocomplete="off" autofocus
+            placeholder="Enther your name" /><br /><br />
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" value="sasi@gmail.com" size="20" placeholder="Enter your email"
+            readonly /><br /><br />
+        <label for="password">Password:</label> <!-- default size of any input is 20-->
+        <input id="password" type="password" name="password" minlength="8" maxlength="12"
+            placeholder="Enter your password" required pattern="[a-Z0-9@!]"><br /><br />
+        <label for="number">Number</label>
+        <input id="number" type="tel" name="number" placeholder="Enther your phone_number"><br /><br />
+        <label for="dob">DOB:</label>
+        <input id="dob" type="date" name="dob"><br /><br />
+        <label for="age">Age:</label>
+        <input id="age" type="number" name="age" increment step="2" min="18" max="65" placeholder="Age"
+            size="30"></input><br /><br />
+        <label for="address ">Address:</label>
+        <textarea id="address" rows="10" cols="80" name="address"></textarea><br /><br />
+        <label for="gender">Gender:</label>
+        <input type="radio" name="gender" value="female">Female
+        <input type="radio" name="gender" value="male">Male
+        <input type="radio" name="gender" value="others">Others
+        <br /><br />
+        <label for="resume">Resume:</label>
+        <input type="file" id="resume" name="resume"><br /><br />
+        <label for="location">Location:</label>
+        <input id="location" type="url" name="location" placeholder="Enther location"><br /><br />
+        <label for="">Language:</label>
+        <select name="language" multiple>
+            <option disabled selected value="" hidden>Select Language</option> <!--input field is hidden-->
+
+            <optgroup label="South India">
+                <option>Tamil</option>
+                <option>Malayalam</option>
+                <option>kanada</option>
+                <option>Telugu</option>
+            </optgroup>
+            <optgroup label="South India">
+                <option>Pujabi</option>
+                <option>Hindi</option>
+                <option>Kanada</option>
+                <option>Urdu</option>
+            </optgroup>
+
+        </select><br /><br /> <!--to create topdown list-->
+
+        <label for="skills">Skills:</label>
+        <input type="checkbox" name="skills" values="WenTech" />Webtech
+        <input type="checkbox" name="skills" values="SQL" />SQL
+        <input type="checkbox" name="skills" values="JAVA" />Java
+        <input type="checkbox" name="skills" values="Python" />Python
+        <input type="checkbox" name="skills" values="Testing" />Testing
+        <br /><br />
+
+
+        <label for="">Time:</label>
+        <input type="time"><br /><br />
+        <label for="">Date and Time</label>
+        <input type="datetime-local"><br /><br />
+        <label for="">Week:</label>
+        <input type="week"><br /><br />
+        <label for=" ">Month:</label>
+        <input type="month"><br /><br />
+        <label for="">Colors:</label>
+        <input type="color"><br /><br />
+        <label for="">Range:</label>
+        <input type="range"><br /><br />
+        <label for="">Search</label>
+        <input type="search" placeholder="Search here"><br /><br />
+
+
+
+        <button type="submit">submit</button>
+        <button type="reset">Reset</button>
+        <button type="button">Just a button</button>
+
+        <br /><br /><br /><br /><br />
+    </form>
+
+</body>
+
+</html>
